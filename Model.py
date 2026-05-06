@@ -10,5 +10,13 @@ y = data.iloc[: , -1]
 model = RandomForestClassifier()
 model.fit(x,y)
 
-predictions = model.predict([[5.4 , 3 , 4.5,1.5]])
+
+data_test = pd.read_excel("iris-test.xlsx")
+x_test = data_test.iloc[: , :-1]
+y_test = data_test.iloc[:,-1]
+
+predictions = model.predict(x_test)
 print(predictions)
+
+
+
