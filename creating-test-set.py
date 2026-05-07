@@ -5,7 +5,6 @@ import pandas as pd
 df = pd.read_csv("housing.csv")
 
 # Ther eis the problem with this approach
-
 def shuffle_and_split(data , test_ratio):
     np.random.seed(42)
     shuffled_indices = np.random.permutation(len(data))
