@@ -12,7 +12,7 @@ model.fit(x,y)
 
 
 data_test = pd.read_excel("iris-test.xlsx")
-x_test = data_test.iloc[: , :-1]
+x_test = data_test.iloc[: , :-1] 
 y_test = data_test.iloc[:,-1]
 
 predictions = model.predict(x_test)
@@ -20,3 +20,4 @@ print(predictions)
 
 
 
+ 
